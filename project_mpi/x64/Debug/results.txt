@@ -1,0 +1,23 @@
+  PARALLEL MAX/MIN SEARCH  -  RESULTS
+Array size   : 100000
+MPI processes: 4
+
+Sequential
+  Maximum : 9999.000000  at index 75000
+  Minimum : -9999.000000  at index 25000
+  Time    : 0.000355 s
+
+  Parallel 
+  Maximum : 9999.000000  at index 75000
+  Minimum : -9999.000000  at index 25000
+  Time    : 0.000166 s
+
+  Performance 
+  Speedup    : 2.14x
+  Efficiency : 53.5%
+
+Per-process local results
+  Process  0 : max =    1000.0000,  min =   -1000.0000
+  Process  1 : max =     999.8779,  min =   -9999.0000
+  Process  2 : max =    1000.0000,  min =   -1000.0000
+  Process  3 : max =    9999.0000,  min =    -999.7559
